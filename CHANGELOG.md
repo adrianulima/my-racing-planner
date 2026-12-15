@@ -2,6 +2,10 @@
 
 All notable changes to the **"Racing Planner"** project will be documented in this file.
 
+## 0.11.5
+
+- Updated with data of Season 1 2027
+
 ## 0.11.4
 
 - Fix missing localization keys for de, fr, pl and ru

@@ -9,7 +9,7 @@
     "price": 12.95,
     "sku": 10009,
     "series": [
-      526,
+      634,
       34
     ],
     "logo": "/img/logos/partners/skipbarber-logo.png"
@@ -36,8 +36,7 @@
       45,
       441,
       102,
-      417,
-      575
+      417
     ]
   },
   "3": {
@@ -79,9 +78,9 @@
     "price": 0,
     "sku": 10008,
     "series": [
-      562,
       483,
-      32
+      32,
+      562
     ],
     "logo": "/img/logos/partners/legends-logo.png",
     "skuGroup": {
@@ -90,9 +89,9 @@
       "82": "Dirt Legends Ford '34 Coupe"
     },
     "skuSeries": [
-      562,
       483,
       32,
+      562,
       315
     ]
   },
@@ -131,9 +130,7 @@
     "free": true,
     "price": 0,
     "sku": 10040,
-    "series": [
-      634
-    ],
+    "series": [],
     "logo": "/img/logos/partners/radical-logo.png"
   },
   "18": {
@@ -200,7 +197,6 @@
     "price": 0,
     "sku": 10087,
     "series": [
-      526,
       63
     ],
     "logo": "/img/logos/partners/scca-logo.png"
@@ -222,7 +218,6 @@
       "219": "Gen 4 Grand National"
     },
     "skuSeries": [
-      538,
       624
     ]
   },
@@ -236,7 +231,6 @@
     "price": 12.95,
     "sku": 10110,
     "series": [
-      526,
       65,
       579
     ],
@@ -317,8 +311,7 @@
     "sku": 10010,
     "series": [
       102,
-      417,
-      575
+      417
     ],
     "logo": "/img/logos/brand/iracingnotext-logo.png",
     "group": 2
@@ -344,17 +337,13 @@
     "free": true,
     "price": 0,
     "sku": 10226,
-    "series": [
-      634
-    ],
+    "series": [],
     "logo": "/img/logos/partners/mazda-logo.png",
     "skuGroup": {
       "34": "[Legacy] Mazda MX-5 Cup - 2010",
       "35": "[Legacy] Mazda MX-5 Roadster - 2010"
     },
-    "skuSeries": [
-      634
-    ]
+    "skuSeries": []
   },
   "35": {
     "id": 35,
@@ -365,9 +354,7 @@
     "free": true,
     "price": 0,
     "sku": 10226,
-    "series": [
-      634
-    ],
+    "series": [],
     "logo": "/img/logos/partners/mazda-logo.png",
     "group": 34
   },
@@ -381,9 +368,10 @@
     "price": 0,
     "sku": 10232,
     "series": [
-      526,
       182,
-      190
+      538,
+      190,
+      526
     ],
     "logo": "/img/logos/partners/jrmotorsports-logo.png"
   },
@@ -458,6 +446,7 @@
     "price": 0,
     "sku": 10306,
     "series": [
+      526,
       210
     ],
     "logo": "/img/logos/partners/cadillac-logo.png"
@@ -543,9 +532,7 @@
       "50": "Ruf RT 12R Track",
       "52": "Ruf RT 12R C-Spec"
     },
-    "skuSeries": [
-      526
-    ]
+    "skuSeries": []
   },
   "49": {
     "id": 49,
@@ -569,9 +556,7 @@
     "free": false,
     "price": 12.95,
     "sku": 10353,
-    "series": [
-      526
-    ],
+    "series": [],
     "logo": "/img/logos/partners/ruf-logo.png",
     "group": 48
   },
@@ -611,8 +596,7 @@
     "sku": 10360,
     "series": [
       223,
-      416,
-      574
+      416
     ],
     "logo": "/img/logos/brand/iracingnotext-logo.png"
   },
@@ -727,10 +711,12 @@
     "price": 0,
     "sku": 10394,
     "series": [
+      634,
       139,
       112,
       584,
       526,
+      559,
       231
     ],
     "logo": "/img/logos/partners/mazda-logo.png"
@@ -817,6 +803,7 @@
     "price": 12.95,
     "sku": 10410,
     "series": [
+      526,
       285
     ],
     "logo": "/img/logos/partners/audi-logo.png"
@@ -858,8 +845,7 @@
       306,
       517,
       308,
-      369,
-      500
+      369
     ]
   },
   "79": {
@@ -900,9 +886,7 @@
       305,
       515,
       307,
-      458,
-      501,
-      570
+      458
     ]
   },
   "81": {
@@ -962,8 +946,7 @@
     "sku": 10412,
     "series": [
       308,
-      369,
-      500
+      369
     ],
     "logo": "/img/logos/series/woolatemodelseries-logo.png",
     "group": 78
@@ -995,9 +978,7 @@
     "sku": 10418,
     "series": [
       307,
-      458,
-      501,
-      570
+      458
     ],
     "logo": "/img/logos/partners/wooscseries-logo.png",
     "group": 80
@@ -1142,7 +1123,8 @@
     "sku": 10436,
     "series": [
       327,
-      516
+      516,
+      426
     ]
   },
   "98": {
@@ -1271,7 +1253,8 @@
     "sku": 10452,
     "series": [
       431,
-      456
+      456,
+      526
     ],
     "logo": "/img/logos/partners/dallara-logo.png"
   },
@@ -1439,12 +1422,12 @@
     "sku": 10473,
     "series": [
       451,
+      275,
       526,
       491,
       502,
       492,
-      572,
-      275
+      572
     ],
     "logo": "/img/logos/partners/porsche-logo.png"
   },
@@ -1513,7 +1496,8 @@
     "sku": 10482,
     "series": [
       538,
-      413
+      413,
+      637
     ],
     "logo": "/img/logos/partners/chevrolet-logo.png"
   },
@@ -1528,7 +1512,8 @@
     "sku": 10483,
     "series": [
       538,
-      413
+      413,
+      637
     ],
     "logo": "/img/logos/partners/ford-logo.png"
   },
@@ -1612,9 +1597,6 @@
     "price": 12.95,
     "sku": 10494,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -1625,8 +1607,10 @@
       419,
       447,
       539,
+      451,
       275,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/bmw-logo.png"
   },
@@ -1639,23 +1623,7 @@
     "free": false,
     "price": 12.95,
     "sku": 10495,
-    "series": [
-      451,
-      526,
-      559,
-      237,
-      228,
-      444,
-      594,
-      595,
-      596,
-      331,
-      419,
-      447,
-      539,
-      275,
-      619
-    ],
+    "series": [],
     "logo": "/img/logos/partners/lamborghini-logo.png"
   },
   "134": {
@@ -1733,9 +1701,7 @@
       116,
       538,
       58,
-      191,
-      229,
-      207
+      191
     ],
     "logo": "/img/logos/partners/chevrolet-logo.png"
   },
@@ -1752,9 +1718,7 @@
       116,
       538,
       58,
-      191,
-      229,
-      207
+      191
     ],
     "logo": "/img/logos/partners/ford-logo.png"
   },
@@ -1771,9 +1735,7 @@
       116,
       538,
       58,
-      191,
-      229,
-      207
+      191
     ],
     "logo": "/img/logos/partners/toyota-logo.png"
   },
@@ -1787,7 +1749,7 @@
     "price": 0,
     "sku": 10507,
     "series": [
-      526,
+      634,
       455
     ],
     "logo": "/img/logos/partners/formulavee-logo.png"
@@ -1801,9 +1763,7 @@
     "free": false,
     "price": 3.25,
     "sku": 10509,
-    "series": [
-      634
-    ],
+    "series": [],
     "logo": "/img/logos/partners/porsche-logo.png"
   },
   "144": {
@@ -1840,12 +1800,12 @@
     "price": 12.95,
     "sku": 10516,
     "series": [
+      634,
+      275,
       526,
       430,
       503,
-      492,
-      275,
-      634
+      492
     ],
     "logo": "/img/logos/partners/hyundai-logo.png"
   },
@@ -1859,12 +1819,12 @@
     "price": 12.95,
     "sku": 10517,
     "series": [
+      634,
+      275,
       526,
       430,
       503,
-      492,
-      275,
-      634
+      492
     ],
     "logo": "/img/logos/partners/honda-logo.png"
   },
@@ -1895,6 +1855,7 @@
     "price": 12.95,
     "sku": 10522,
     "series": [
+      526,
       74
     ],
     "logo": "/img/logos/partners/radical-logo.png"
@@ -1910,12 +1871,12 @@
     "sku": 10523,
     "series": [
       451,
+      275,
       526,
       491,
       502,
       492,
-      572,
-      275
+      572
     ],
     "logo": "/img/logos/partners/astonmartin-logo.png"
   },
@@ -1957,11 +1918,11 @@
     "price": 12.95,
     "sku": 10526,
     "series": [
+      634,
       526,
       430,
       503,
-      492,
-      634
+      492
     ],
     "logo": "/img/logos/partners/hyundai-logo.png"
   },
@@ -1976,7 +1937,8 @@
     "sku": 10527,
     "series": [
       538,
-      413
+      413,
+      637
     ],
     "logo": "/img/logos/partners/buicklesabre87-logo.png"
   },
@@ -2006,9 +1968,6 @@
     "price": 12.95,
     "sku": 10532,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -2019,8 +1978,10 @@
       419,
       447,
       539,
+      451,
       275,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/amg-logo.png"
   },
@@ -2035,12 +1996,12 @@
     "sku": 10533,
     "series": [
       451,
+      275,
       526,
       491,
       502,
       492,
-      572,
-      275
+      572
     ],
     "logo": "/img/logos/partners/amg-logo.png"
   },
@@ -2086,10 +2047,10 @@
     "price": 0,
     "sku": 10544,
     "series": [
+      634,
       514,
       112,
-      584,
-      634
+      584
     ],
     "logo": "/img/logos/partners/toyota-logo.png"
   },
@@ -2103,10 +2064,10 @@
     "price": 12.95,
     "sku": 10545,
     "series": [
-      496,
-      495,
       260,
-      484
+      484,
+      496,
+      495
     ],
     "logo": "/img/logos/partners/mercedes-logo.png"
   },
@@ -2120,10 +2081,10 @@
     "price": 12.95,
     "sku": 10548,
     "series": [
+      634,
       519,
       112,
-      584,
-      634
+      584
     ],
     "logo": "/img/logos/partners/renault-logo.png"
   },
@@ -2138,7 +2099,8 @@
     "sku": 10549,
     "series": [
       520,
-      521
+      521,
+      526
     ],
     "logo": "/img/logos/partners/rayracing-logo.png"
   },
@@ -2167,6 +2129,7 @@
     "price": 12.95,
     "sku": 10552,
     "series": [
+      526,
       502,
       525,
       572
@@ -2214,9 +2177,6 @@
     "price": 12.95,
     "sku": 10555,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -2227,8 +2187,10 @@
       419,
       447,
       539,
+      451,
       275,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/porsche-logo.png"
   },
@@ -2299,9 +2261,6 @@
     "price": 12.95,
     "sku": 10563,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -2312,8 +2271,10 @@
       419,
       447,
       539,
+      451,
       275,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/ferrari-logo.png"
   },
@@ -2346,7 +2307,8 @@
     "sku": 10566,
     "series": [
       538,
-      413
+      413,
+      637
     ],
     "logo": "/img/logos/partners/pontiac-logo.png"
   },
@@ -2360,16 +2322,15 @@
     "price": 12.95,
     "sku": 10567,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
       594,
       595,
       596,
-      619
+      451,
+      619,
+      526
     ],
     "logo": "/img/logos/partners/audi-logo.png"
   },
@@ -2478,9 +2439,6 @@
     "price": 12.95,
     "sku": 10576,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -2491,7 +2449,9 @@
       419,
       447,
       539,
-      619
+      451,
+      619,
+      526
     ],
     "logo": "/img/logos/partners/chevrolet-logo.png"
   },
@@ -2505,9 +2465,6 @@
     "price": 12.95,
     "sku": 10580,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -2518,8 +2475,10 @@
       419,
       447,
       539,
+      451,
       275,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/ford-logo.png"
   },
@@ -2533,18 +2492,20 @@
     "price": 12.95,
     "sku": 10581,
     "series": [
-      526,
       182,
-      190
+      538,
+      190,
+      526
     ],
     "skuGroup": {
       "186": "Street Stock - Casino M2",
       "187": "Street Stock - Eagle T3"
     },
     "skuSeries": [
-      526,
       182,
-      190
+      538,
+      190,
+      526
     ]
   },
   "187": {
@@ -2557,9 +2518,10 @@
     "price": 12.95,
     "sku": 10581,
     "series": [
-      526,
       182,
-      190
+      538,
+      190,
+      526
     ],
     "group": 186
   },
@@ -2573,8 +2535,6 @@
     "price": 12.95,
     "sku": 10583,
     "series": [
-      526,
-      559,
       237,
       228,
       444,
@@ -2585,7 +2545,8 @@
       419,
       447,
       539,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/mclaren-logo.png"
   },
@@ -2600,12 +2561,12 @@
     "sku": 10584,
     "series": [
       451,
+      275,
       526,
       491,
       502,
       492,
-      572,
-      275
+      572
     ],
     "logo": "/img/logos/partners/bmw-logo.png"
   },
@@ -2620,9 +2581,7 @@
     "sku": 10585,
     "series": [
       399,
-      405,
-      423,
-      422
+      405
     ],
     "logo": "/img/logos/partners/ford-logo.png"
   },
@@ -2636,7 +2595,6 @@
     "price": 0,
     "sku": 10586,
     "series": [
-      526,
       564
     ]
   },
@@ -2651,9 +2609,7 @@
     "sku": 10587,
     "series": [
       399,
-      405,
-      423,
-      422
+      405
     ],
     "logo": "/img/logos/partners/chevrolet-logo.png"
   },
@@ -2680,8 +2636,6 @@
     "price": 12.95,
     "sku": 10590,
     "series": [
-      526,
-      559,
       237,
       228,
       444,
@@ -2692,7 +2646,8 @@
       419,
       447,
       539,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/acura-logo.png"
   },
@@ -2779,7 +2734,8 @@
     "sku": 10601,
     "series": [
       538,
-      524
+      524,
+      638
     ],
     "logo": "/img/logos/partners/chevrolet-logo.png"
   },
@@ -2794,7 +2750,8 @@
     "sku": 10602,
     "series": [
       538,
-      524
+      524,
+      638
     ],
     "logo": "/img/logos/partners/ford-logo.png"
   },
@@ -2857,9 +2814,6 @@
     "price": 12.95,
     "sku": 10608,
     "series": [
-      451,
-      526,
-      559,
       237,
       228,
       444,
@@ -2870,8 +2824,10 @@
       419,
       447,
       539,
+      451,
       275,
-      619
+      619,
+      526
     ],
     "logo": "/img/logos/partners/astonmartin-logo.png"
   },
@@ -2899,9 +2855,9 @@
     "price": 12.95,
     "sku": 10611,
     "series": [
-      451,
       299,
       476,
+      451,
       275,
       472
     ],
@@ -2917,12 +2873,12 @@
     "price": 12.95,
     "sku": 10614,
     "series": [
+      634,
+      275,
       526,
       430,
       503,
-      492,
-      275,
-      634
+      492
     ],
     "logo": "/img/logos/partners/audi-logo.png"
   },
@@ -2984,7 +2940,7 @@
     "price": 12.95,
     "sku": 10619,
     "series": [
-      526,
+      634,
       455
     ],
     "logo": "/img/logos/partners/formulavee-logo.png",
@@ -2993,7 +2949,7 @@
       "215": "Formula Vee - Conqueror"
     },
     "skuSeries": [
-      526,
+      634,
       455
     ]
   },
@@ -3007,7 +2963,7 @@
     "price": 12.95,
     "sku": 10619,
     "series": [
-      526,
+      634,
       455
     ],
     "logo": "/img/logos/partners/formulavee-logo.png",
@@ -3023,11 +2979,12 @@
     "price": 0,
     "sku": 10620,
     "series": [
+      634,
+      275,
       571,
       112,
       584,
-      557,
-      275
+      557
     ],
     "logo": "/img/logos/partners/bmw-logo.png"
   },
@@ -3041,7 +2998,8 @@
     "price": 12.95,
     "sku": 10621,
     "series": [
-      625
+      625,
+      526
     ],
     "logo": "/img/logos/partners/caterham-logo.png",
     "skuGroup": {
@@ -3065,7 +3023,6 @@
     "price": 12.95,
     "sku": 10621,
     "series": [
-      526,
       626,
       634
     ],
@@ -3082,10 +3039,36 @@
     "price": 12.95,
     "sku": 10088,
     "series": [
-      538,
       624
     ],
     "logo": "/img/logos/partners/chevrolet-logo.png",
     "group": 24
+  },
+  "220": {
+    "id": 220,
+    "name": "Lamborghini Temerario GT3",
+    "categories": [
+      "sports_car"
+    ],
+    "free": false,
+    "price": 12.95,
+    "sku": 10626,
+    "series": [
+      237,
+      228,
+      444,
+      594,
+      595,
+      596,
+      331,
+      419,
+      447,
+      539,
+      451,
+      275,
+      619,
+      526
+    ],
+    "logo": "/img/logos/partners/lamborghini-logo.png"
   }
 }
